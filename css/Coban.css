@@ -1,0 +1,104 @@
+body{
+    background: url("../Imagenes/semuc_champey_guatemala_opt_0.jpg") ; 
+    background-repeat: no-repeat; 
+    background-position: center; 
+    background-attachment: fixed; 
+
+
+
+} 
+
+div{
+
+    width: 50%;  
+    background: #ffffff;  
+    margin: 25px;  
+    padding: 30px; 
+    border: 15px solid #e2f135; 
+
+
+
+}
+
+h1{
+    color: #fff700; 
+    text-align: center;  
+    font-size: 45px;  
+    font-family: "arial"; 
+
+
+
+}
+
+h2{
+    color: #f0a21b;  
+    text-align: left;  
+    font-size: 45px;  
+    font-family: "arial"; 
+
+    
+
+}
+
+h3{
+    color: #d6f461;  
+    text-align: left;  
+    font-size: 45px;  
+    font-family: "arial"; 
+
+
+
+}
+
+p{
+    color: rgb(0, 255, 247);  
+    text-align: justify;  
+    font-size: 25px;  
+    font-family: "arial"; 
+
+
+
+}
+
+img{
+    width: 350px;  
+    height: 250px; 
+    margin: 5px;  
+    align-items: center; 
+    border-radius: 50px;  
+    border: 10px solid #ebf21f; 
+    
+    
+
+}
+a{
+
+    font-size: 25px; 
+    text-decoration: none;
+    margin: 30px;
+    background: #72bd46;
+    padding: 30px; 
+    display: inline-block; 
+    color: black; 
+    box-shadow: 0px 5px 0px chartreuse; 
+
+
+
+}
+a:hover{
+    box-shadow: 4px 4px 4px cornflowerblue;
+    background: coral;
+    color: brown;
+
+
+}
+a:active{
+    box-shadow: none;
+    background: #D4BE33;
+    color: aqua;
+
+}
+
+
+
+

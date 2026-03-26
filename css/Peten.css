@@ -1,0 +1,100 @@
+body{
+    background: url("../Imagenes/Parque-Nacional-Tikal-en-Petén-1024x683.jpg") ;  
+    background-repeat: no-repeat; 
+    background-position: center;  
+    background-attachment: fixed; 
+
+
+
+} 
+
+div{
+
+    width: 50%;  
+    background: #ffffff;  
+    margin: 25px;  
+    padding: 30px;  
+    border: 5px solid #1b86a9; 
+
+
+
+}
+
+h1{
+    color: #f4be0d;  
+    text-align: center;  
+    font-size: 45px;  
+    font-family: "arial"; 
+
+
+
+}
+
+h2{
+    color: #0e90e7;  
+    text-align: left;  
+    font-size: 45px;  
+    font-family: "arial"; 
+
+    
+
+}
+
+h3{
+    color: #000000;  
+    text-align: left;  
+    font-size: 45px;  
+    font-family: "arial"; 
+
+
+
+}
+
+p{
+    color: rgb(242, 219, 17);  
+    text-align: justify;  
+    font-size: 19px;  
+    font-family: "arial"; 
+
+
+
+}
+
+img{
+    width: 350px;  
+    height: 250px;  
+    margin: 25px;  
+    align-items: center;  
+    border-radius: 200px;  
+    border: 13px solid #0c779b; 
+     
+    
+
+}
+a{
+
+    font-size: 25px; 
+    text-decoration: none;
+    margin: 30px;
+    background: #72bd46;
+    padding: 30px; 
+    display: inline-block; 
+    color: black; 
+    box-shadow: 0px 5px 0px chartreuse; 
+
+
+
+}
+a:hover{
+    box-shadow: 4px 4px 4px cornflowerblue;
+    background: coral;
+    color: brown;
+
+
+}
+a:active{
+    box-shadow: none;
+    background: #D4BE33;
+    color: aqua;
+
+}
